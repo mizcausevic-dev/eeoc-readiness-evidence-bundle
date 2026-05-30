@@ -1,0 +1,49 @@
+{
+  "evidence_bundle_version": "0.1",
+  "bundle": {
+    "id": "momentumhr-eeoc-2026q4",
+    "subject": "MomentumHR Inc. — 2026 Q4 EEOC AI Guidance readiness package (req-2026-1843 Senior Backend Engineer hiring funnel)",
+    "purpose": "eeoc-investigation-readiness",
+    "created_at": "2026-12-15T16:00:00Z",
+    "creator": "compliance-officer@momentumhr.example",
+    "expires_at": "2027-12-15T00:00:00Z",
+    "labels": {
+      "profile": "eeoc-readiness-v0.1",
+      "period": "2026-Q4",
+      "in-scope-ai-systems": ["VendorE HireAssess v2.x"],
+      "ofccp-applicable": "true",
+      "ofccp-aap-effective-year": "2026"
+    }
+  },
+  "items": [
+    {"id": "ugesp-validation",            "path": "content/ugesp-validation-2026.pdf",            "media_type": "application/pdf",  "sha256": "d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1", "size_bytes": 245760, "labels": {"control_family": "title-vii-disparate-impact", "control_spec": "ugesp-validation-study"}},
+    {"id": "four-fifths-2026q4",          "path": "content/four-fifths-test-2026q4.json",         "media_type": "application/json", "sha256": "d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2", "size_bytes": 49152, "labels": {"control_family": "title-vii-disparate-impact", "control_spec": "four-fifths-rule-test-report"}},
+    {"id": "job-analysis",                "path": "content/job-analysis-senior-backend-eng.pdf",  "media_type": "application/pdf",  "sha256": "d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3", "size_bytes": 102400, "labels": {"control_family": "title-vii-disparate-impact", "control_spec": "job-analysis-documentation"}},
+    {"id": "ada-accommodation-design",    "path": "content/ada-accommodation-pathway.pdf",        "media_type": "application/pdf",  "sha256": "d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4", "size_bytes": 81920, "labels": {"control_family": "ada-accommodation", "control_spec": "ada-accommodation-pathway-documentation"}},
+    {"id": "screen-reader-attestation",   "path": "content/vendore-screen-reader-attestation.pdf","media_type": "application/pdf",  "sha256": "d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5", "size_bytes": 32768, "labels": {"control_family": "ada-accommodation", "control_spec": "screen-reader-compatibility-attestation"}},
+    {"id": "accommodation-log-2026q4",    "path": "content/accommodation-request-log-2026q4.csv","media_type": "text/csv",          "sha256": "d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6d6", "size_bytes": 16384, "labels": {"control_family": "ada-accommodation", "control_spec": "accommodation-request-log"}},
+    {"id": "age-band-perf-2026q4",        "path": "content/age-band-performance-2026q4.json",     "media_type": "application/json", "sha256": "d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7d7", "size_bytes": 24576, "labels": {"control_family": "adea-age-fairness", "control_spec": "age-band-cohort-performance-report"}},
+    {"id": "gina-non-use",                "path": "content/vendore-gina-non-use-attestation.pdf", "media_type": "application/pdf",  "sha256": "d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8", "size_bytes": 16384, "labels": {"control_family": "gina-genetic-info-prohibition", "control_spec": "gina-non-use-attestation"}},
+    {"id": "eeoc-recordkeeping-log",      "path": "content/eeoc-recordkeeping-log-2026q4.ndjson", "media_type": "application/x-ndjson","sha256": "d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9d9", "size_bytes": 614400, "labels": {"control_family": "eeoc-recordkeeping", "control_spec": "eeoc-recordkeeping-log"}},
+    {"id": "applicant-flow-data-2026",    "path": "content/applicant-flow-data-2026.csv",         "media_type": "text/csv",          "sha256": "dadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadada", "size_bytes": 122880, "labels": {"control_family": "eeoc-recordkeeping", "control_spec": "applicant-flow-data"}},
+    {"id": "ofccp-aap-2026",              "path": "content/ofccp-aap-2026.pdf",                   "media_type": "application/pdf",  "sha256": "dbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdb", "size_bytes": 409600, "labels": {"control_family": "ofccp-federal-contractor", "control_spec": "ofccp-aap-document"}},
+    {"id": "eeo-1-2025",                  "path": "content/eeo-1-2025.pdf",                       "media_type": "application/pdf",  "sha256": "dcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdc", "size_bytes": 81920, "labels": {"control_family": "ofccp-federal-contractor", "control_spec": "eeo-1-report"}}
+  ],
+  "relationships": [
+    {"from": "four-fifths-2026q4",   "kind": "evidences", "to": "ugesp-validation"},
+    {"from": "age-band-perf-2026q4", "kind": "evidences", "to": "ugesp-validation"},
+    {"from": "applicant-flow-data-2026", "kind": "evidences", "to": "four-fifths-2026q4"},
+    {"from": "accommodation-log-2026q4", "kind": "evidences", "to": "ada-accommodation-design"}
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "signer_key_uri": "https://momentumhr.example/.well-known/keys/eeoc-readiness-signer.json#k-2026q4",
+    "signature_b64": "ILLUSTRATIVE_PLACEHOLDER_SIGNATURE_FOR_PROFILE_DOCUMENTATION_PURPOSES_ONLY"
+  },
+  "audit_stream_emission": {
+    "emitted_to": "https://momentumhr.example/.well-known/audit-stream/eeoc-readiness/momentumhr-eeoc-2026q4.json",
+    "events": [
+      {"kind": "eeoc_readiness.bundle_published", "emitted_at": "2026-12-15T16:00:00Z"}
+    ]
+  }
+}

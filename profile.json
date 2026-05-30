@@ -1,0 +1,116 @@
+{
+  "evidence_bundle_profile_version": "0.1",
+  "profile_id": "eeoc-readiness-v0.1",
+  "title": "EEOC AI Guidance Readiness Evidence Bundle",
+  "purpose": "Profile of the Evidence Bundle spec scoped to evidence an employer's program toward EEOC AI Guidance (May 2023), Title VII, ADA (1990 as amended), Section 504 of the Rehabilitation Act, ADEA (1967), GINA (2008), and OFCCP federal-contractor obligations (where applicable) for AI tools used in hiring, promotion, performance evaluation, and termination. NOT compliance attestation.",
+  "applies_to": [
+    "private-employer",
+    "public-employer",
+    "federal-contractor",
+    "employment-agency",
+    "staffing-agency",
+    "platform-employer"
+  ],
+  "obligation_families": [
+    {
+      "code": "title-vii-disparate-impact",
+      "title": "Title VII Disparate-Impact Framework",
+      "citation": "Title VII §703(k) + EEOC Strategic Enforcement Plan 2024-2028 + UGESP (Uniform Guidelines on Employee Selection Procedures, 29 CFR Part 1607)",
+      "summary": "Disparate-impact evidence per the four-fifths-rule and the broader UGESP framework, including job-relatedness and business-necessity defenses.",
+      "required_evidence_kinds": [
+        "ugesp-validation-study",
+        "four-fifths-rule-test-report",
+        "job-analysis-documentation",
+        "business-necessity-attestation",
+        "alternative-selection-procedures-considered"
+      ]
+    },
+    {
+      "code": "ada-accommodation",
+      "title": "ADA Reasonable Accommodation Pathway",
+      "citation": "ADA Title I (42 USC §12101) + EEOC AI Guidance May 2023 §3 + DOJ ADA guidance for employers",
+      "summary": "Reasonable-accommodation pathway for candidates / employees with disabilities including screen-reader-compatible assessments, alternative selection process, extended time, and human-review options.",
+      "required_evidence_kinds": [
+        "ada-accommodation-pathway-documentation",
+        "screen-reader-compatibility-attestation",
+        "alternative-selection-process-design",
+        "accommodation-request-log",
+        "human-reviewer-training-record"
+      ]
+    },
+    {
+      "code": "adea-age-fairness",
+      "title": "ADEA Age-Fairness Framework",
+      "citation": "Age Discrimination in Employment Act of 1967 (29 USC §621)",
+      "summary": "Age-fairness evidence: protected-age-band cohort performance (40+ vs <40, broken by decade), reverse-engineering defense for any feature that could proxy for age.",
+      "required_evidence_kinds": [
+        "age-band-cohort-performance-report",
+        "age-proxy-feature-attestation"
+      ]
+    },
+    {
+      "code": "gina-genetic-info-prohibition",
+      "title": "GINA Genetic Information Prohibition",
+      "citation": "Genetic Information Nondiscrimination Act of 2008 (42 USC §2000ff)",
+      "summary": "Attestation that the AI tool does not collect, store, or use genetic information.",
+      "required_evidence_kinds": [
+        "gina-non-use-attestation"
+      ]
+    },
+    {
+      "code": "eeoc-recordkeeping",
+      "title": "EEOC Recordkeeping",
+      "citation": "29 CFR §1602.14 + §1602.31",
+      "summary": "Records preserved per 29 CFR §1602 for at least one year from making of the record or personnel action involved (whichever is later); longer when charge or action is pending.",
+      "required_evidence_kinds": [
+        "eeoc-recordkeeping-log",
+        "personnel-action-record",
+        "applicant-flow-data"
+      ]
+    },
+    {
+      "code": "ofccp-federal-contractor",
+      "title": "OFCCP Federal Contractor Obligations",
+      "citation": "Executive Order 11246 + Section 503 + VEVRAA + OFCCP regulations 41 CFR Parts 60-1, 60-2, 60-300, 60-741",
+      "summary": "Applicable to federal contractors / subcontractors >= $50K + 50 employees. Affirmative action program, EEO-1 reporting, applicant-flow-data preserved, VEVRAA + Section 503 disclosure compliance.",
+      "required_evidence_kinds": [
+        "ofccp-aap-document",
+        "eeo-1-report",
+        "applicant-flow-data-ofccp-format",
+        "ofccp-vevraa-disclosure",
+        "ofccp-section-503-disclosure"
+      ],
+      "conditional": "Only applicable when employer is a federal contractor / subcontractor meeting OFCCP thresholds"
+    }
+  ],
+  "decision_document_requirements": {
+    "required_when_gap_present": true,
+    "fields": [
+      "decision_id",
+      "buyer",
+      "subject",
+      "decision_status",
+      "rationale",
+      "conditions",
+      "publishing",
+      "history"
+    ]
+  },
+  "freshness_windows": {
+    "validation_studies": "P365D",
+    "four_fifths_tests": "P90D",
+    "applicant_flow_data": "P30D",
+    "accommodation_logs": "P30D",
+    "eeoc_recordkeeping": "P365D",
+    "ofccp_aap": "P365D"
+  },
+  "audit_stream_emission_conventions": {
+    "bundle_published_event_kind": "eeoc_readiness.bundle_published",
+    "gap_detected_event_kind": "eeoc_readiness.gap_detected",
+    "remediation_committed_event_kind": "eeoc_readiness.remediation_committed"
+  },
+  "signature": {
+    "required": true,
+    "algorithm": "ed25519"
+  }
+}
